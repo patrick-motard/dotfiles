@@ -31,6 +31,13 @@ docs/CLAUDE.md
 dot_pi/
 .pi/
 
+# Orca configuration and bot homes are private
+/.orca
+/dot_orca
+/dot_orca.*
+/*_dot_orca
+/*_dot_orca.*
+
 thoughts/
 dot_zshenv
 dot_config/refine-clipboard/dictionary.txt

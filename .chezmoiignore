@@ -3,6 +3,7 @@ CLAUDE.md
 .hammerspoon/Spoons/
 README.md
 docs/
+tests/
 .claude/ticket-state.json*
 
 # Managed by private dotfiles (use target paths, not source paths)
@@ -16,6 +17,10 @@ docs/
 .ssh/config
 .claude/
 .pi/
+
+# Orca configuration and bot homes are private
+.orca
+.orca/**
 
 .zshenv
 
