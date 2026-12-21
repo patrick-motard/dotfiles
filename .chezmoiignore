@@ -16,6 +16,8 @@ docs/
 .ssh/config
 .claude/
 .pi/
+.orca
+.orca/**
 
 .zshenv
 

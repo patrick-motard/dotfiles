@@ -30,6 +30,11 @@ private_dot_claude/
 docs/CLAUDE.md
 dot_pi/
 .pi/
+/.orca
+/dot_orca
+/dot_orca.*
+/*_dot_orca
+/*_dot_orca.*
 
 thoughts/
 dot_zshenv
